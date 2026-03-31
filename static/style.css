@@ -1,0 +1,176 @@
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen,
+        Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+    background: linear-gradient(135deg, #2ecc71 0%, #27ae60 100%);
+    margin: 0;
+    padding: 2rem;
+    color: #2c3e50;
+}
+
+.container {
+    max-width: 600px;
+    margin: 0 auto;
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 2.5rem 2rem;
+    box-shadow:
+        0 8px 16px rgba(0, 0, 0, 0.10),
+        0 4px 8px rgba(0, 0, 0, 0.05);
+}
+
+.app-title {
+    text-align: center;
+    margin-bottom: 1rem;
+    font-size: 2rem;
+    font-weight: 700;
+    color: #2c3e50;
+}
+
+form {
+    display: flex;
+    gap: 0.5rem;
+    margin-bottom: 1.5rem;
+}
+
+input[type="search"] {
+    flex: 1;
+    padding: 0.6rem 1rem;
+    font-size: 1.1rem;
+    border: 2px solid #ced6e0;
+    border-radius: 8px;
+    background-color: #f9fafb;
+    color: #34495e;
+    transition: border-color 0.25s ease, background-color 0.25s ease;
+    box-sizing: border-box;
+}
+
+input[type="search"]:focus {
+    outline: none;
+    border-color: #007bff;
+    background-color: #ffffff;
+    box-shadow: 0 0 6px rgba(0, 123, 255, 0.3);
+}
+
+button[type="submit"] {
+    background-color: #007bff;
+    color: #ffffff;
+    border: none;
+    padding: 0 1.75rem;
+    font-size: 1.1rem;
+    border-radius: 8px;
+    cursor: pointer;
+    user-select: none;
+    transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+button[type="submit"]:hover,
+button[type="submit"]:focus {
+    background-color: #0056b3;
+    box-shadow: 0 4px 12px rgba(0, 86, 179, 0.5);
+    outline: none;
+}
+
+.result-box {
+    min-height: 140px;
+    border-left: 5px solid #007bff;
+    background: #f6f8fa;
+    padding: 1.25rem 1.5rem;
+    border-radius: 8px;
+    margin-bottom: 2rem;
+    color: #34495e;
+    white-space: pre-wrap;
+    font-size: 1.15rem;
+    box-sizing: border-box;
+}
+
+.suggestions-section h2 {
+    color: #2c3e50;
+    font-weight: 700;
+    margin-bottom: 0.75rem;
+}
+
+#prefixInput[type="search"] {
+    width: 100%;
+    max-width: 100%;
+    padding: 0.6rem 1rem;
+    font-size: 1.1rem;
+    border: 2px solid #ced6e0;
+    border-radius: 8px;
+    background-color: #f9fafb;
+    color: #34495e;
+    transition: border-color 0.25s ease, background-color 0.25s ease;
+    box-sizing: border-box;
+    margin-bottom: 0.75rem;
+}
+
+#prefixInput[type="search"]:focus {
+    outline: none;
+    border-color: #007bff;
+    background-color: #ffffff;
+    box-shadow: 0 0 6px rgba(0, 123, 255, 0.3);
+}
+
+.suggestions-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    max-height: 150px;
+    overflow-y: auto;
+    border: 1px solid #d1d9e6;
+    border-radius: 8px;
+    background-color: #ffffff;
+    box-sizing: border-box;
+}
+
+.suggestions-list li {
+    padding: 0.5rem 1rem;
+    border-bottom: 1px solid #eef1f5;
+    cursor: pointer;
+    border-radius: 6px;
+    color: #2c3e50;
+    transition: background-color 0.2s ease, color 0.2s ease;
+    user-select: none;
+}
+
+.suggestions-list li:last-child {
+    border-bottom: none;
+}
+
+.suggestions-list li:hover,
+.suggestions-list li:focus {
+    background-color: #007bff;
+    color: #ffffff;
+    outline: none;
+}
+
+.visually-hidden,
+.sr-only {
+    position: absolute !important;
+    width: 1px !important;
+    height: 1px !important;
+    padding: 0 !important;
+    margin: -1px !important;
+    overflow: hidden !important;
+    clip: rect(0, 0, 0, 0) !important;
+    border: 0 !important;
+    white-space: nowrap !important; 
+}
+
+/* Responsive adjustments */
+@media (max-width: 640px) {
+    .container {
+        padding: 1.5rem 1.25rem;
+    }
+    form {
+        flex-direction: column;
+    }
+    input[type="search"],
+    #prefixInput[type="search"],
+    button[type="submit"] {
+        width: 100%;
+        margin: 0 0 0.75rem 0;
+    }
+    button[type="submit"] {
+        margin-bottom: 0;
+    }
+}
